@@ -4,6 +4,16 @@ django-tracepanel installs `tracepanel[django]`, any patch of its own minor
 version. What changes in each version is in
 [tracepanel's changelog](https://github.com/tracepanel/tracepanel-python/blob/main/CHANGELOG.md).
 
+## 0.18.0 (2026-12-10)
+
+Needs `tracepanel` 0.18.0 (installed with it).
+
+### Changed
+
+- Installs `tracepanel[django]` 0.18, with `tracepanel-agent` 0.18.0: MCP
+  calls the app, checks it against budgets and a baseline, and writes before
+  and after reports for a PR.
+
 ## 0.17.0 (2026-11-20)
 
 Needs `tracepanel` 0.17.0 (installed with it).
